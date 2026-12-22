@@ -1,0 +1,15 @@
+WARSZTATOWNIK
+
+Prywatny notatnik mechanika na telefon. Działa także bez internetu.
+
+URUCHOMIENIE
+1. Wgraj cały folder "warsztatownik" na swoją stronę (adres musi zaczynać się od https).
+2. Otwórz w telefonie: https://twoja-strona/warsztatownik/
+3. NAJPIERW dodaj ją do ekranu głównego, a dopiero potem wpisuj dane:
+   iPhone (Safari): Udostępnij, Do ekranu początkowego
+   Android (Chrome): menu z trzema kropkami, Dodaj do ekranu głównego
+4. Zawsze otwieraj ją z ikony na ekranie głównym.
+
+DANE
+Na serwerze leży tylko pusty program. Auta, zdjęcia i notatki są zapisane wyłącznie w telefonie.
+Rób kopię: Ustawienia, Przygotuj kopię, Zapisz plik kopii.
